@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="DeerCasual logo">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#19f2b5"/>
+      <stop offset="100%" stop-color="#42e8f4"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="22" fill="#06101d"/>
+  <circle cx="60" cy="64" r="29" fill="none" stroke="url(#g1)" stroke-width="8"/>
+  <path d="M32 53 L18 28 M43 44 L34 20 M88 53 L102 28 M77 44 L86 20" stroke="url(#g1)" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="49" cy="64" r="3.8" fill="#42e8f4"/>
+  <circle cx="71" cy="64" r="3.8" fill="#42e8f4"/>
+  <path d="M51 78 Q60 85 69 78" fill="none" stroke="#19f2b5" stroke-width="4" stroke-linecap="round"/>
+</svg>

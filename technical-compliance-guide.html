@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>2026 Technical Compliance Guide | DeerCasual</title>
+  <meta name="description" content="Detailed 2026 technical compliance execution guide for Apple App Store, Google Play, data residency, UX controls, and periodic audit governance."/>
+  <meta name="robots" content="index,follow"/>
+  <link rel="canonical" href="https://deercasual.com/technical-compliance-guide.html"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="fx-grid" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="DeerCasual logo"/><span>DEERCASUAL</span></a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="services.html">Business Services</a>
+        <a href="advantages.html">Team Strengths</a>
+        <a href="news.html">Team Updates</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-panel">
+        <span class="kicker">Implementation Standard</span>
+        <h1>Technical Compliance Guide 2026</h1>
+        <p>
+          Engineering-focused requirements for store submission, SDK governance, privacy implementation,
+          and multi-region operational compliance.
+        </p>
+      </div>
+      <div class="hero-visual" role="img" aria-label="Technical compliance visualization">
+        <div class="hero-overlay">
+          <small>Execution Rules</small>
+          <h3>Build, Release, Audit</h3>
+          <p>A practical baseline for iOS, Android, data sovereignty, and anti-fraud controls.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="legal-content section glass">
+    <h1>2026 Technical Compliance Execution Guide (Mandatory Reading)</h1>
+    <p>
+      This guide is aligned with Apple App Store and Google Play policy evolution, region-based data sovereignty rules,
+      ad and in-app purchase compliance controls, and operational risk governance requirements for 2026.
+    </p>
+
+    <section>
+      <h2>Part I. Apple App Store (iOS) Technical Compliance</h2>
+      <h3>1. Privacy Labels</h3>
+      <ul>
+        <li>App Store privacy labels must accurately map all collection categories, purpose classes, and third-party sharing scenarios.</li>
+        <li>Where data is associated to user/account context, corresponding linkage categories must be declared truthfully.</li>
+        <li>Policy documentation and store declarations must remain consistent. Mismatches may trigger rejection or delisting risks.</li>
+      </ul>
+      <h3>2. ATT Enforcement (2026 Upgraded Expectations)</h3>
+      <ul>
+        <li>Before any IDFA-access path, call requestTrackingAuthorization and honor user choice.</li>
+        <li>If tracking is denied, propagate allow_tracking=false (or equivalent) to all relevant SDKs and ad layers.</li>
+        <li>No ATT bypass through alternative persistent identifiers, hidden device fingerprint reconstruction, or obfuscated tracking code.</li>
+        <li>For iOS 18 adaptation, follow platform prompt frequency constraints and avoid repeated coercive authorization prompts.</li>
+      </ul>
+      <h3>3. Other iOS Compliance Controls</h3>
+      <ul>
+        <li>No hidden features, review bypass code paths, or deceptive purchase entry points.</li>
+        <li>Sensitive permission access (photos, contacts, etc.) must be explicit, purpose-bound, and user-controllable.</li>
+        <li>Subscription metadata (price, period, renewal logic) must be transparent and non-misleading.</li>
+        <li>If AI-generated content is included, disclosure should also align with store listing clarity requirements.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part II. Google Play (Android) Technical Compliance</h2>
+      <h3>1. Data Safety Form</h3>
+      <ul>
+        <li>Google Play data safety declarations must accurately describe collection, sharing, encryption in transit, and storage protection controls.</li>
+        <li>False or incomplete declarations can trigger rejection, removal, or enforcement actions.</li>
+      </ul>
+      <h3>2. SDK Transparency and Responsibility (2026 Upgrade)</h3>
+      <ul>
+        <li>Developers remain responsible for all integrated third-party SDK behavior and downstream data implications.</li>
+        <li>SDK inventory should remain current, documented, and compatible with modern privacy sandbox requirements where applicable.</li>
+        <li>Deprecated, non-compliant, or over-privileged SDK modules should be replaced or removed promptly.</li>
+        <li>For Android 15 adaptation, avoid irrelevant permission requests and implement privacy-sensitive rendering safeguards where required.</li>
+      </ul>
+      <h3>3. Other Android Compliance Controls</h3>
+      <ul>
+        <li>Support secure behavior for OTP/masked sensitive data views in recording or sharing contexts when platform APIs support this control.</li>
+        <li>No malicious payloads, no forced-ad click behavior, and no policy-violating ad placements.</li>
+        <li>64-bit support should be maintained in line with store requirements.</li>
+        <li>Subscription services must offer clear in-app management and cancellation discoverability.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part III. 2026 Data Residency and Sovereignty Execution</h2>
+      <ul>
+        <li>When region-specific law imposes localization obligations, store applicable user data in compliant in-region infrastructure.</li>
+        <li>Cross-border transfer requires lawful basis and mechanism (adequacy, SCC-equivalent contracts, assessments, approvals, or local alternatives).</li>
+        <li>Maintain a residency compliance ledger: storage location, transfer path, legal basis, purpose, retention, and processor map.</li>
+        <li>Re-validate residency strategies against emerging requirements in active regions, including newly tightened sovereignty regimes.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part IV. Interaction Design Compliance Enhancements</h2>
+      <ul>
+        <li>Dual confirmation is required for high-value purchases (recommended threshold equivalent to USD/EUR 50 or above).</li>
+        <li>Auto-renew subscriptions should include second-step confirmation with period, price, and renewal terms.</li>
+        <li>Privacy policy entry points must be available in store listing, launch/login experience, and in-app settings/about pages.</li>
+        <li>Permission dialogs must disclose purpose and allow refusal without deceptive pressure patterns.</li>
+        <li>Rewarded-ad interactions should clearly state reward conditions and avoid coercive forcing.</li>
+        <li>Complaint channels should support privacy complaints, ad complaints, and UGC complaints with processing feedback windows.</li>
+        <li>Where required, ad logic, recommendation logic, and simplified data-flow transparency should be made discoverable to users.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part V. Compliance Risk Control and Periodic Audit</h2>
+      <h3>1. Risk Control Measures</h3>
+      <ul>
+        <li>Establish a pre-launch compliance review process for code, SDKs, policy text, and UX compliance checkpoints.</li>
+        <li>Assign policy-watch ownership for global privacy law changes, store policy updates, and system-version compliance impacts.</li>
+        <li>Maintain third-party partner due diligence, contractual data duties, and rapid suspension procedures for violations.</li>
+        <li>Build rights-request workflows for access, correction, deletion, and complaint handling with auditable logs.</li>
+        <li>Apply encryption, access-control minimization, and periodic security assessment for leakage/tamper/loss risk reduction.</li>
+        <li>Run recurring compliance training for engineering, operations, and support teams.</li>
+      </ul>
+      <h3>2. Required Review Cycle</h3>
+      <ul>
+        <li>Perform a full legal and technical compliance review every 6 months.</li>
+        <li>Review scope should include legal clauses, SDK/version fitness, ATT and privacy controls, data lifecycle mapping, anti-fraud strategy, and rights-request SLA performance.</li>
+      </ul>
+      <p>
+        Questions, feedback, complaint reporting, or governance communication can be sent to support@DeerCasual.com or zhaoxiaotang@DeerCasual.com.
+      </p>
+    </section>
+
+    <section>
+      <h2>Part VI. App Monetization Technical Checklist</h2>
+      <ul>
+        <li>Rewarded-video completion verification and anti-loop abuse checks must be enabled before rewards are issued.</li>
+        <li>Interstitial frequency controls and app-open placement safeguards should prevent disruptive or deceptive user flows.</li>
+        <li>Banner rendering should respect policy-safe placement and avoid accidental-click design patterns.</li>
+        <li>IAP receipt validation must be server-verified or equivalent secure verification path where architecture requires.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part VII. Logging, Evidence, and Forensic Readiness</h2>
+      <ul>
+        <li>Maintain immutable audit traces for sensitive admin operations and fraud-rule decisions where feasible.</li>
+        <li>Store incident evidence with integrity controls for post-incident analysis and dispute handling.</li>
+        <li>Log retention windows should align with legal obligations and minimization principles.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Part VIII. Version Governance and Continuous Improvement</h2>
+      <ul>
+        <li>Each major app release should include a compliance delta review and sign-off checkpoint.</li>
+        <li>Policy and SDK changes should trigger fast-track impact assessments and corrective release planning.</li>
+        <li>Conduct recurring post-release audits to verify technical controls remain effective in production traffic.</li>
+      </ul>
+    </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-wrap">
+      <small>DeerCasual.com | Support: support@DeerCasual.com | Contact: zhaoxiaotang@DeerCasual.com</small>
+      <small>Address: No. 58 Chongchuan Road, Chongchuan District, Nantong, Jiangsu, China. Nantong Software Park (Chongchuan Science and Technology Park).</small>
+      <nav class="footer-links" aria-label="Legal navigation">
+        <a href="privacy-policy.html">Privacy Policy</a>
+        <a href="terms-of-service.html">Terms of Service</a>
+        <a href="technical-compliance-guide.html">Technical Compliance Guide 2026</a>
+      </nav>
+      <small>Copyright <span data-year></span> DeerCasual. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
